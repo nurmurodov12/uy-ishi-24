@@ -356,3 +356,36 @@
 //     console.log("Eng pas ball qayta topshirsh");
     
 // }
+
+//9 )
+// const a = 15
+// const b = 15
+// const c = 14
+
+// if (a === b) {
+//     console.log("a va b sonlari teng");
+    
+// } else if (a === c) {
+//     console.log("  a va c sonlari teng");
+    
+// } else if (b === c ) {
+//     console.log("b va c sonlari bir biriga teng");
+    
+// } else {
+//     console.log("ozaro teng sonlari yuq");
+    
+// }
+
+// 10 )
+const a = 17
+const b = 15
+if (a % 2 === 0 && b % 2 === 0) {
+    console.log("ozaro just sonlar");
+    
+} else if (a % 2 !== 0 && b % 2 !== 0) {
+    console.log("ozaro toq sonlar");
+    
+} else {
+    console.log("bittasi toq bittasi juft");
+    
+}
